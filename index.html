@@ -8,7 +8,7 @@ const sizes=[800,900,900,900,1050,1050,900,900,900,900,800,800,900,900,1050,1050
 const positions=stacks.map((s,i)=>[4,5,14,15].includes(i)?'Corner':'Intermediate');
 let units=[],selected=null;
 const rawByFloor={};
-matrix.split('\\n').forEach(line=>{const [floor,vals]=line.split(':');rawByFloor[Number(floor)]=vals.split(',');});
+matrix.split('\n').forEach(line=>{const [floor,vals]=line.split(':');rawByFloor[Number(floor)]=vals.split(',');});
 for(let floor=40;floor>=8;floor--){
  const count=(floor>=8&&floor<=10)?11:20;
  for(let i=0;i<count;i++){
